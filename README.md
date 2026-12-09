@@ -1,6 +1,6 @@
-![make.fun](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519.svg)
-![Rank](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/nurilamrullah-lab/first-1000-playbook/rank.svg)
-![Reward](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/nurilamrullah-lab/first-1000-playbook/reward.svg)
+[![make.fun](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
+[![Rank](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/nurilamrullah-lab/first-1000-playbook/rank.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
+[![Reward](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/nurilamrullah-lab/first-1000-playbook/reward.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
 
 # The First $1,000 Playbook
 
@@ -28,4 +28,4 @@ cat /tmp/playbook-out/entry.txt
 
 ## Bounty
 
-https://make.fun/bounty/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519
+[The First $1,000 Playbook — make.fun](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
