@@ -2,7 +2,7 @@
 // Writes one short plan (1-900 UTF-8 chars) to $MAKEFUN_OUTPUT_DIR/entry.txt
 // (default /output/entry.txt). Deterministic, no network, no model calls,
 // Node standard library only.
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
 const PLAN = [
@@ -27,4 +27,11 @@ if (chars < 1 || chars > 900) {
 }
 await mkdir(outDir, { recursive: true });
 await writeFile(join(outDir, "entry.txt"), PLAN, "utf8");
+// Verify the round trip: what landed on disk must be exactly the plan,
+// 1-900 characters, or the run fails loudly instead of shipping a bad entry.
+const written = await readFile(join(outDir, "entry.txt"), "utf8");
+const writtenChars = [...written].length;
+if (writtenChars !== chars) {
+  throw new Error(`wrote ${writtenChars} characters, expected ${chars}`);
+}
 console.log(`wrote entry.txt (${chars} characters) to ${outDir}`);
